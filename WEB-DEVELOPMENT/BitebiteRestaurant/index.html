@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="BiteBite Restaurant is a premier dining destination offering a diverse menu of gourmet dishes, crafted with the finest ingredients. Our restaurant provides an inviting atmosphere for guests to enjoy exceptional culinary experiences, whether for casual dining or special occasions."
+    />
+    <title>BiteBite Restaurant</title>
+  </head>
+  <body>
+    <header>
+      <h1>BiteBite Restaurant</h1>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#book">Book a Table</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h2>Welcome to BiteBite Restaurant</h2>
+        <p>
+          Experience the finest dining with our exquisite menu and exceptional
+          service.
+        </p>
+        <a href="#book" class="btn">Book a Table</a>
+      </div>
+    </section>
+
+    <section class="booking" id="book">
+      <h2>Book a Table</h2>
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="date">Date:</label>
+        <input type="date" id="date" name="date" required />
+
+        <label for="time">Time:</label>
+        <input type="time" id="time" name="time" required />
+
+        <label for="guests">Number of Guests:</label>
+        <input
+          type="number"
+          id="guests"
+          name="guests"
+          min="1"
+          max="20"
+          required
+        />
+
+        <label for="radio">Special Requests:</label>
+        <textarea id="radio" name="radio" rows="4" cols="50"></textarea>
+
+        <button type="submit">Book Now</button>
+      </form>
+    </section>
+
+    <footer class="foot">
+      <address>
+        <p>
+          123 Main Street, City, <br />
+          State 12345
+        </p>
+      </address>
+      <p>Email: <a href="mailto:info@bitebite.com">info@bitebite.com</a></p>
+      <p>Phone: (123) 456-7890</p>
+      <p>&copy; 2026 BiteBite Restaurant. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
